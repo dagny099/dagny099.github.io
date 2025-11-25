@@ -65,7 +65,8 @@ h1, h2, h3, h4, h5, h6{
 
 .cards-grid{
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 330px));
+  justify-content: center;
   gap: clamp(1rem, 2vw, 1.5rem);
 }
 
@@ -122,7 +123,8 @@ h1, h2, h3, h4, h5, h6{
 
 .project-grid{
   display:grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 360px));
+  justify-content: center;
   gap: clamp(1rem, 2vw, 1.4rem);
 }
 
@@ -324,7 +326,8 @@ h1, h2, h3, h4, h5, h6{
 /* Dual CTA row */
 .home .feature__wrapper .cta-row{
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(140px, 180px));
+  justify-content: center;
   gap: .6rem;
   margin: .6rem .4rem;
 } 
@@ -359,7 +362,8 @@ h1, h2, h3, h4, h5, h6{
 
 .home .section-tiles{
   display:grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 310px));
+  justify-content: center;
   gap: clamp(.6rem, 1vw, .9rem);
   padding-inline: var(--page-edge);
   margin: 1.25rem 0 1.5rem;
@@ -827,7 +831,7 @@ h1, h2, h3, h4, h5, h6{
 }
 
 /* Keep homepage feature-row behavior intact */
-.home .feature__wrapper .cta-row{ display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:.6rem; margin:.6rem .4rem; }
+.home .feature__wrapper .cta-row{ display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,180px)); justify-content:center; gap:.6rem; margin:.6rem .4rem; }
 .home .feature__wrapper .btn--cta{ --c: var(--section-accent, #0f766e); }
 
 /* Top-nav icon colors (search + hamburger) */
