@@ -16,9 +16,8 @@ categories: ["Data Products & Interfaces"]
 stack: [JavaScript, Chrome Extension (Manifest V3), Chrome Storage API, MutationObserver]
 status: WIP
 header:
-  teaser: assets/images/portfolio/mj-extension-popup.png
-  overlay_image: assets/images/portfolio/mj-extension-hero.png
-  overlay_filter: 0.25
+  teaser: /assets/images/mj-extension/screenshot_popup_1_bookmarked.png
+  overlay_color: "#06402B"
   caption: "Never lose track of the Midjourney images that sparked your imagination"
   actions:
     - label: "View Repo"
@@ -75,6 +74,8 @@ The URL standardization solves a real pain point: Midjourney serves the same ima
 ## How It Works
 
 The extension uses Chrome's Manifest V3 architecture with four coordinated components:
+
+<img src="/assets/images/mj-extension/mj-extension-simple-architecture-diagram-v1.png" alt="Architecture: content script, background service worker, popup and shared URL logic" style="max-width: 100%; margin: 1em 0;">
 
 | Component | Role |
 |-----------|------|
@@ -133,12 +134,19 @@ function isExtensionContextValid() {
 
 ## Screens & Artifacts
 
-*Note: Screenshots to be added to `assets/images/portfolio/` after Chrome Web Store submission.*
+**Extension popup** with a bookmarked image:
 
-- Extension popup showing bookmarked images
-- Hover button overlay on Midjourney explore page
-- Exported HTML gallery rendered in browser
-- User flow diagram: [mj-extension-user-journey-diagram.png](https://github.com/dagny099/mj-extension/blob/main/docs/images/mj-extension-user-journey-diagram.png)
+<img src="/assets/images/mj-extension/screenshot_popup_1_bookmarked.png" alt="Extension popup showing a bookmarked Midjourney image" style="max-width: 428px; width: 100%; margin: 1em 0;">
+
+**User journey**, from hovering over an image to exporting a gallery:
+
+<img src="/assets/images/mj-extension/mj-extension-user-journey-diagram.png" alt="User journey diagram for the Midjourney Image Tracker" style="max-width: 100%; margin: 1em 0;">
+
+**Interaction flow:**
+
+<img src="/assets/images/mj-extension/mj-extension-simple-user-flow-v1.png" alt="Simple user interaction flow" style="max-width: 100%; margin: 1em 0;">
+
+Detailed diagrams in the repo: [architecture flow](https://github.com/dagny099/mj-extension/blob/main/docs/images/mj-extension-architecture-flow-diagram.png), [background service worker](https://github.com/dagny099/mj-extension/blob/main/docs/images/mj-extension-background-service-worker-flow-diagram.png), [sequence](https://github.com/dagny099/mj-extension/blob/main/docs/images/mj-extension-sequence-flow-diagram.png), [component communication](https://github.com/dagny099/mj-extension/blob/main/docs/images/mj-extension-simple-component-communication-diagram.png).
 
 ---
 
@@ -149,5 +157,5 @@ function isExtensionContextValid() {
 
 **Deep dives:**
 - [URL Standardization Logic](https://github.com/dagny099/mj-extension/blob/main/docs/url-standardization.md)
-- [API Reference](https://github.com/dagny099/mj-extension/blob/main/docs/api-reference.md)
+- [Technical Overview](https://github.com/dagny099/mj-extension/blob/main/docs/technical-overview.md)
 - [Development Guide](https://github.com/dagny099/mj-extension/blob/main/docs/development-guide.md)
